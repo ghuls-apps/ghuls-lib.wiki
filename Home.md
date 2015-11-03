@@ -1,0 +1,1 @@
+Welcome to the ghuls-lib wiki! This wiki documents the methods in the library module for the GitHub User Language Statistics applications: ghuls-cli and ghuls-web!
